@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="mainBorderPane" prefHeight="760.0" prefWidth="1200.0"
+            stylesheets="@../css/style.css"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hms.controller.MainController">
+
+    <left>
+        <VBox prefWidth="230.0" spacing="10.0" styleClass="sidebar">
+            <padding>
+                <Insets bottom="20.0" left="15.0" right="15.0" top="20.0"/>
+            </padding>
+            <Label styleClass="sidebar-title" text="HMS Panel"/>
+            <Button fx:id="btnDashboard" mnemonicParsing="false" onAction="#showDashboard" styleClass="nav-btn" text="Dashboard"/>
+            <Button fx:id="btnRooms" mnemonicParsing="false" onAction="#showRooms" styleClass="nav-btn" text="Room Management"/>
+            <Button fx:id="btnCustomers" mnemonicParsing="false" onAction="#showCustomers" styleClass="nav-btn" text="Customer Management"/>
+            <Button fx:id="btnBookings" mnemonicParsing="false" onAction="#showBookings" styleClass="nav-btn" text="Booking System"/>
+            <Button fx:id="btnBilling" mnemonicParsing="false" onAction="#showBilling" styleClass="nav-btn" text="Billing Management"/>
+        </VBox>
+    </left>
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="top-bar">
+            <padding>
+                <Insets bottom="14.0" left="20.0" right="20.0" top="14.0"/>
+            </padding>
+            <Label styleClass="app-title" text="Hotel Management System"/>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane styleClass="content-wrapper"/>
+    </center>
+</BorderPane>

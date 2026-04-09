@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" styleClass="screen-root"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hms.controller.RoomController">
+
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <Label styleClass="screen-title" text="Room Management"/>
+
+    <HBox spacing="10.0">
+        <TextField fx:id="txtRoomId" editable="false" promptText="Room ID (auto)" prefWidth="120.0"/>
+        <TextField fx:id="txtType" promptText="Room Type" prefWidth="170.0"/>
+        <TextField fx:id="txtPrice" promptText="Price" prefWidth="120.0"/>
+        <ComboBox fx:id="cmbStatus" prefWidth="160.0" promptText="Select Status"/>
+        <Button mnemonicParsing="false" onAction="#addRoom" styleClass="primary-btn" text="Add"/>
+        <Button mnemonicParsing="false" onAction="#updateRoom" styleClass="secondary-btn" text="Update"/>
+        <Button mnemonicParsing="false" onAction="#deleteRoom" styleClass="danger-btn" text="Delete"/>
+        <Button mnemonicParsing="false" onAction="#clearForm" styleClass="secondary-btn" text="Clear"/>
+    </HBox>
+
+    <HBox spacing="10.0">
+        <TextField fx:id="txtSearch" promptText="Search by ID, Type, Status" prefWidth="320.0"/>
+    </HBox>
+
+    <TableView fx:id="roomTable" prefHeight="500.0" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colRoomId" prefWidth="90.0" text="ID"/>
+            <TableColumn fx:id="colType" prefWidth="240.0" text="Type"/>
+            <TableColumn fx:id="colPrice" prefWidth="160.0" text="Price"/>
+            <TableColumn fx:id="colStatus" prefWidth="180.0" text="Status"/>
+        </columns>
+    </TableView>
+</VBox>

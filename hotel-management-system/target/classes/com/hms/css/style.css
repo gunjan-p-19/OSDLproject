@@ -1,0 +1,172 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f5f7fb;
+}
+
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #1f3b5b, #284f78);
+}
+
+.sidebar-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dce8f5;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-pref-height: 40px;
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+    -fx-padding: 0 12 0 12;
+}
+
+.nav-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-text-fill: #ffffff;
+}
+
+.active-nav {
+    -fx-background-color: #f2f8ff;
+    -fx-text-fill: #183557;
+    -fx-font-weight: bold;
+}
+
+.top-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dbe5f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #213a5c;
+}
+
+.content-wrapper {
+    -fx-background-color: #f5f7fb;
+}
+
+.screen-root {
+    -fx-background-color: #f5f7fb;
+}
+
+.screen-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3b5b;
+}
+
+.primary-btn {
+    -fx-background-color: #2d7ff9;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #1f6de0;
+}
+
+.secondary-btn {
+    -fx-background-color: #eef3fa;
+    -fx-text-fill: #223853;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #dfe8f6;
+}
+
+.danger-btn {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #cc3d2f;
+}
+
+.metric-card,
+.panel {
+    -fx-background-color: #ffffff;
+    -fx-padding: 14px;
+    -fx-border-color: #d6e1ee;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.metric-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6d829d;
+}
+
+.metric-value {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b4165;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b4464;
+}
+
+.text-field,
+.combo-box,
+.date-picker {
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #cad9ea;
+    -fx-padding: 6px;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d2dfec;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #edf3fb;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #d2dfec;
+    -fx-size: 36px;
+}
+
+.stat-value {
+    -fx-font-weight: bold;
+    -fx-text-fill: #223853;
+}
+
+.status-available {
+    -fx-text-fill: #188a3a;
+    -fx-font-weight: bold;
+}
+
+.status-booked {
+    -fx-text-fill: #cb2525;
+    -fx-font-weight: bold;
+}
+
+.status-maintenance {
+    -fx-text-fill: #b07900;
+    -fx-font-weight: bold;
+}

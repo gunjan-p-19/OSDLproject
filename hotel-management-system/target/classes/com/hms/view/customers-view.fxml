@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" styleClass="screen-root"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hms.controller.CustomerController">
+
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <Label styleClass="screen-title" text="Customer Management"/>
+
+    <HBox spacing="10.0">
+        <TextField fx:id="txtCustomerId" editable="false" promptText="Customer ID (auto)" prefWidth="145.0"/>
+        <TextField fx:id="txtName" promptText="Name" prefWidth="180.0"/>
+        <TextField fx:id="txtPhone" promptText="Phone" prefWidth="140.0"/>
+        <TextField fx:id="txtEmail" promptText="Email" prefWidth="220.0"/>
+        <Button mnemonicParsing="false" onAction="#addCustomer" styleClass="primary-btn" text="Add"/>
+        <Button mnemonicParsing="false" onAction="#updateCustomer" styleClass="secondary-btn" text="Update"/>
+        <Button mnemonicParsing="false" onAction="#deleteCustomer" styleClass="danger-btn" text="Delete"/>
+        <Button mnemonicParsing="false" onAction="#clearForm" styleClass="secondary-btn" text="Clear"/>
+    </HBox>
+
+    <TextField fx:id="txtSearch" promptText="Search by ID, Name, Phone, Email" prefWidth="360.0"/>
+
+    <TableView fx:id="customerTable" prefHeight="500.0" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCustomerId" prefWidth="100.0" text="ID"/>
+            <TableColumn fx:id="colName" prefWidth="220.0" text="Name"/>
+            <TableColumn fx:id="colPhone" prefWidth="180.0" text="Phone"/>
+            <TableColumn fx:id="colEmail" prefWidth="280.0" text="Email"/>
+        </columns>
+    </TableView>
+</VBox>

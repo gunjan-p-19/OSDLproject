@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="18.0" styleClass="screen-root"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.hms.controller.DashboardController">
+
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <Label styleClass="screen-title" text="Dashboard"/>
+        <Button mnemonicParsing="false" onAction="#refreshStats" styleClass="primary-btn" text="Refresh"/>
+    </HBox>
+
+    <GridPane hgap="14.0" vgap="14.0">
+        <VBox styleClass="metric-card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <Label styleClass="metric-title" text="Total Rooms"/>
+            <Label fx:id="lblTotalRooms" styleClass="metric-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="metric-card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <Label styleClass="metric-title" text="Available Rooms"/>
+            <Label fx:id="lblAvailableRooms" styleClass="metric-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="metric-card" GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <Label styleClass="metric-title" text="Total Customers"/>
+            <Label fx:id="lblTotalCustomers" styleClass="metric-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="metric-card" GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <Label styleClass="metric-title" text="Total Bookings"/>
+            <Label fx:id="lblTotalBookings" styleClass="metric-value" text="0"/>
+        </VBox>
+
+        <VBox styleClass="metric-card" GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <Label styleClass="metric-title" text="Pending Payments"/>
+            <Label fx:id="lblPendingPayments" styleClass="metric-value" text="0"/>
+        </VBox>
+    </GridPane>
+
+    <VBox styleClass="panel" spacing="8.0" VBox.vgrow="ALWAYS">
+        <Label styleClass="section-title" text="Quick Notes"/>
+        <Label text="- Use Room Management to maintain room inventory and statuses."/>
+        <Label text="- Use Booking System to create date-based bookings with conflict checks."/>
+        <Label text="- Use Billing to track pending/paid bills and generate receipts."/>
+    </VBox>
+</VBox>
